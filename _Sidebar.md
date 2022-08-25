@@ -1,7 +1,12 @@
 #### Planeación 
-* firma contrato
+* [Contrato](ver contrato)
 #### Análisis
+*
 #### Diseño
+*
 #### Construcción
+*
 #### Pruebas
+*
 #### Implantación
+*
