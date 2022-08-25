@@ -1,5 +1,5 @@
 #### Planeación 
-* [Contrato](ver contrato)
+* [contrato](contrato_aplicacion)
 #### Análisis
 *
 #### Diseño
