@@ -1,4 +1,4 @@
-#### Planeación 
+### Planeación 
 * [Contrato](contrato_aplicacion)
 #### Análisis
 *
