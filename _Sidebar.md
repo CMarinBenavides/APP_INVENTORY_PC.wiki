@@ -1,4 +1,4 @@
-#### Planeación 
+* #### Planeación 
 * #### Análisis
 * #### Diseño
 * #### Construcción
