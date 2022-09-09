@@ -1,2 +1,2 @@
-| Código || Descripción || Usuario || Desarrollador |
-| --- || --- || --- || --- |
+| Código | Descripción | Usuario | Desarrollador |
+| --- | --- | --- | --- |
