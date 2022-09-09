@@ -3,7 +3,8 @@
 * [Acta de inicio](Acta_aplicacion)
 * [Cronograma](cronograma_app)
 #### Análisis
-* [requerimientos](Requerimientos)
+* [Requerimientos](Requerimientos)
+* [Acta de Requerimientos](Acta de Requerimientos)
 #### Diseño
 * [Diagrama actividades](Diagrama_actividades)
 * [Diagrama de clases](Diagrama_clases)
