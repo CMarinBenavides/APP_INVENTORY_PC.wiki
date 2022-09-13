@@ -1,7 +1,8 @@
 | Código |  Descripción | Usuario | Desarrollador | Aprobación | Justificación (En caso de No) |
 | --- |  --- | --- | --- | --- | --- |
-| RQ01 || El usuario | Cristian Felipe Marín Benavides |||
-| RQ02 || El usuario | Cristian Felipe Marín Benavides |||
-| RQ03 || El usuario | Cristian Felipe Marín Benavides |||
-| RQ04 || El usuario | Cristian Felipe Marín Benavides |||
-| RQ05 || El usuario | Cristian Felipe Marín Benavides |||
+| RQ01 | El usuario adiciona un artículo con el nombre, stock y precio por unidad. Además, el código se genera automáticamente por cada artículo. En caso de encontrarse un mismo artículo (ej. Se adiciona una tarjeta de video de una marca en específico que ya está) simplemente se agrega al stock del artículo que ya se encuentre. La aplicación por su parte guarda el nuevo artículo con la fecha y hora de adición o por su defecto la fecha de la última adición de ese mismo artículo. | El usuario | Cristian Felipe Marín Benavides |||
+| RQ02 | El usuario por medio del nombre o código del artículo, modifica tanto el nombre y precio por unidad del artículo (el código está ligado al nombre por lo que el código se modifica con respecto a la inicial del nombre del artículo). La aplicación agrega la última fecha de modificación y en caso de no modificarse el artículo el espacio se encuentra vacío. | El usuario | Cristian Felipe Marín Benavides |||
+| RQ03 | El usuario elimina el artículo por su nombre o código y con el stock que se quiere eliminar (por defecto el stock para eliminar está en 1). En caso de no encontrarse dicho artículo se muestran posibles resultados.
+ | El usuario | Cristian Felipe Marín Benavides |||
+| RQ04 | La aplicación muestra alertas cuando se adiciona un artículo (en caso de que ya exista también muestra una alerta), cuando se modifica y cuando se elimina un artículo (en caso de no encontrarse ninguna posible coincidencia muestra una alerta). | El usuario | Cristian Felipe Marín Benavides |||
+| RQ05 | La aplicación genera un reporte de los artículos en el inventario con el nombre del artículo, stock, fecha de adición y última fecha de modificación. También si se requiere generar un reporte de unos artículos en específico se ingresa el nombre o código del artículo. | El usuario | Cristian Felipe Marín Benavides |||
