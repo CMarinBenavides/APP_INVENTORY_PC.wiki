@@ -3,3 +3,8 @@ Aplicación la cual permite adicionar, eliminar y controlar el ingreso y salida 
 | Desarrollador | Cliente |
 | --- | --- |
 | Cristian Felipe Marin Benavides | Andrés Camilo Machuca Rodriguez |
+
+| Requerimientos | Versión |
+| --- | --- |
+| JDK | 1.8 o superior |
+| Base de datos | SqLite |
