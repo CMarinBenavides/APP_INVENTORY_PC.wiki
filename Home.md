@@ -7,4 +7,3 @@ Aplicación la cual permite adicionar, eliminar y controlar el ingreso y salida 
 | Requerimientos | Versión |
 | --- | --- |
 | JDK | 1.8 o superior |
-| Base de datos | SqLite |
