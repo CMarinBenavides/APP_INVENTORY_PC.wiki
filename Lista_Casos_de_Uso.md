@@ -1,3 +1,3 @@
 | código | Nombre corto | Prioridad |
 | --- | --- | --- |
-| CU01 | adicionar articulo | ** |
+| [CU01](CU01 Adicionar articulo) | adicionar articulo | ** |
