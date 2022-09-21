@@ -5,8 +5,8 @@
 #### Análisis
 * [Requerimientos](Requerimientos)
 * [Acta de Requerimientos](Acta_de_Requerimientos)
-#### Diseño
 * [Listado de casos de uso](Lista_Casos_de_Uso)
+#### Diseño
 * [Diagrama actividades](Diagrama_actividades)
 * [Diagrama de clases](Diagrama_clases)
 * [Diagrama de secuencias](Diagrama_secuencias)
