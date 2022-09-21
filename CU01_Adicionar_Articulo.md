@@ -1,8 +1,9 @@
 # Identificación
 
-***
+**
 | Campo | Información |
 | --- | --- |
+| Código | CU02 |
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Adicionar Articulo |
 | Descripción | |
@@ -16,14 +17,14 @@
 
 # Flujo
 
-***
+**
 | Actor | Sistema |
 | --- | --- |
 |||
 
 # Excepciones
 
-***
+**
 | Paso | Solución |
 | --- | --- |
 |||
