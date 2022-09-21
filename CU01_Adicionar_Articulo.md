@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU02 |
+| Código | CU01 |
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Adicionar Articulo |
 | Descripción | |
