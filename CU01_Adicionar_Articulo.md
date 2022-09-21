@@ -1,6 +1,5 @@
 # Identificación
 
-**
 | Campo | Información |
 | --- | --- |
 | Código | CU02 |
@@ -17,14 +16,12 @@
 
 # Flujo
 
-**
 | Actor | Sistema |
 | --- | --- |
 |||
 
 # Excepciones
 
-**
 | Paso | Solución |
 | --- | --- |
 |||
