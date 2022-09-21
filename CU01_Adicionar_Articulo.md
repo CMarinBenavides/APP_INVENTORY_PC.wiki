@@ -1,3 +1,3 @@
 | Campo | Información |
 | --- | --- |
-| Autor | Cristian Felipe Marin Benavides | hola |
+| Autor | Cristian Felipe Marin Benavides || hola |
