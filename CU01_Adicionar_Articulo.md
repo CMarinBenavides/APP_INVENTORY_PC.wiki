@@ -8,7 +8,7 @@
 | Nombre | Adicionar Articulo |
 | Actor | usuario |
 | Descripción | Adicionar un articulo con su nombre y con su serial que representa el tipo de articulo que es con una longitud de 5 caracteres numéricos  |
-| Datos entrada | Nombre y serial por tipo de articulo |
+| Datos entrada | Nombre y serial |
 | Datos salida | N/A |
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
