@@ -19,11 +19,20 @@
 | Actor | Sistema |
 | --- | --- |
 | 1. Ingresar datos de entrada ||
-| 2. Oprimir el botón "Actualizar"  | 3. Validar que los campos de los datos no estén vacíos |
-|| 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
-
+| 2. Oprimir el botón "Actualizar"  | 3. Validar que el campo modificado no este vacío |
+|| 4. Validar que el stock y serial sean un numero entero no negativo, que el valor por unidad sea un numero flotante no negativo y que el nombre no contenga caracteres especiales |
+|||
 # Excepciones
 
+## Excepción 1
 | Paso | Solución |
 | --- | --- |
-|||
+|3. El campo modificado esta vacío | 3.1 No almaceno los datos del campo vacío |
+|| 3.2 Mostrar mensaje en pantalla "El dato (campo vacío) no será modificado" |
+
+## Excepción 2
+| Paso | Solución |
+| --- | --- |
+| 4. El stock no es un numero entero positivo, el serial no es numero entero positivo, el precio por unidad no es un numero flotante positivo o el nombre contiene caracteres especiales | 4.1 No almaceno los datos |
+|| 4.2 Mostrar mensaje en pantalla "El (dato no valido) no es valido" |
+|| 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
