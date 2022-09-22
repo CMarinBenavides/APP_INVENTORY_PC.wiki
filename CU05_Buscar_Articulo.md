@@ -40,3 +40,7 @@
 || 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales) o el numero no es un entero positivo" |
 
 ## Excepciones
+
+| Excepción | Solución |
+| --- | --- |
+| El modulo de persistencia no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
