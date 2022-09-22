@@ -1,4 +1,6 @@
-# Identificación
+# Modificar Articulo
+
+## Identificación
 
 | Campo | Información |
 | --- | --- |
@@ -15,7 +17,7 @@
 | Dependencias | CU05 |
 | Mockup | |
 
-# Flujo
+## Flujo
 
 | Actor | Sistema |
 | --- | --- |
@@ -25,15 +27,15 @@
 || 5. Modificar el articulo con los campos modificados, y la fecha y hora de la ultima modificación |
 || 6. Almacenar articulo | 
 
-# Excepciones
+## Excepciones
 
-## Excepción 1
+### Excepción 1
 | Paso | Solución |
 | --- | --- |
 |3. El campo modificado esta vacío | 3.1 No almaceno los datos del campo vacío |
 || 3.2 Mostrar mensaje en pantalla "El dato (campo vacío) no será modificado" |
 
-## Excepción 2
+### Excepción 2
 | Paso | Solución |
 | --- | --- |
 | 4. El stock no es un numero entero positivo, el serial no es numero entero positivo, el precio por unidad no es un numero flotante positivo o el nombre contiene caracteres especiales | 4.1 No almaceno los datos |
