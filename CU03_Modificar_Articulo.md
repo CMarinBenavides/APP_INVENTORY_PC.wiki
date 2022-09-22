@@ -6,7 +6,7 @@
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Modificar Articulo |
 | Descripción | Modificar el nombre, stock y precio por unidad del artículo el cual se busca por medio del nombre o serial del tipo de articulo. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. |
-| Datos entrada | nombre, stock y precio por unidad |
+| Datos entrada | nombre y/o serial, stock y precio por unidad |
 | Datos salida | N/A |
 | Actor | usuario |
 | Requerimiento base | RQ03 |
