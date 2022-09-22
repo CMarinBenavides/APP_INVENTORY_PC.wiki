@@ -27,17 +27,21 @@
 || 5. Almacenar articulo con el nombre y la serial |
 || 6. Generar alerta con el mensaje "¡Ingresado exitosamente!" |
 
-## Excepciones
+## Flujo alterno
 
-### Excepción 1
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
 || 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
 
-### Excepción 2
 | Paso | Solución |
 | --- | --- |
 |4. El nombre contiene caracteres especiales o el serial no es un numero positivo | 4.1 No almaceno los datos |
 || 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales) o el numero no es un entero positivo" |
 || 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
+
+## Excepciones
+
+| Excepción | Solución |
+| --- | --- |
+| El modulo de persistencia no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
