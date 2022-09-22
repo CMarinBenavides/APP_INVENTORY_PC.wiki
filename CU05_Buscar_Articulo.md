@@ -19,10 +19,15 @@
 
 | Actor | Sistema |
 | --- | --- |
-|||
+| 1. Ingresar datos de entrada ||
+| 2. Oprimir botón "Buscar" | 3. Validar los campos que no estén vacíos |
+|| 4. Validar que el nombre no tenga caracteres especiales y que el serial sea un numero entero no negativo |
+|| 5. Buscar articulo |
+|| 6. Mostrar lista de artículos con el articulo o posibles resultados |
 
 # Excepciones
 
+## Excepción 1
 | Paso | Solución |
 | --- | --- |
 |||
