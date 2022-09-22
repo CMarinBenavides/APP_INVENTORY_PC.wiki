@@ -17,7 +17,7 @@
 | Mockup | |
 | Autor | Cristian Felipe Marin Benavides |
 
-# Flujo
+## Flujo
 
 | Actor | Sistema |
 | --- | --- |
@@ -40,4 +40,4 @@
 || 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales) o el numero no es un entero positivo" |
 || 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
 
-# Excepciones
+## Excepciones
