@@ -5,9 +5,9 @@
 | Código | CU05 |
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Buscar Articulo |
-| Descripción | |
-| Datos entrada ||
-| Datos salida | |
+| Descripción | Buscar articulo por medio del nombre o el serial del tipo de producto |
+| Datos entrada | nombre y/o serial |
+| Datos salida | N/A |
 | Actor | usuario |
 | Requerimiento base | N/A |
 | Precondiciones | N/A |
