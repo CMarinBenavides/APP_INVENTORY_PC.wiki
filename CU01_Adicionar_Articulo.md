@@ -25,7 +25,7 @@
 || 6. Generar alerta con el mensaje "Articulo almacenado" |
 
 # Excepciones
-## Excepción 1
+## Excepción 1-
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
