@@ -5,17 +5,17 @@
 | Campo | Información |
 | --- | --- |
 | Código | CU01 |
-| Autor | Cristian Felipe Marin Benavides |
 | Nombre | Adicionar Articulo |
+| Actor | usuario |
 | Descripción | Adicionar un articulo con su nombre y su serial por tipo de articulo. |
 | Datos entrada | Nombre y/o serial por tipo de articulo |
 | Datos salida | N/A |
-| Actor | usuario |
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
 | Dependencias | N/A |
 | Mockup | |
+| Autor | Cristian Felipe Marin Benavides |
 
 ## Flujo
 
