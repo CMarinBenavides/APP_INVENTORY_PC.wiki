@@ -11,7 +11,7 @@
 | Actor | usuario |
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
-| Postcondiciones | Actualizar el articulo ingresado con la cantidad del articulo (stock) y su precio por unidad |
+| Postcondiciones | N/A |
 | Dependencias | N/A |
 | Mockup | |
 
