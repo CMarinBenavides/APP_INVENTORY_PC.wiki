@@ -4,9 +4,9 @@
 | --- | --- |
 | Código | CU04 |
 | Autor | Cristian Felipe Marin Benavides |
-| Nombre | Adicionar Articulo |
-| Descripción | |
-| Datos entrada ||
+| Nombre | Eliminar Articulo |
+| Descripción | Eliminar articulo del inventario |
+| Datos entrada | nombre o serial del tipo de producto |
 | Datos salida | |
 | Actor | usuario |
 | Requerimiento base | |
