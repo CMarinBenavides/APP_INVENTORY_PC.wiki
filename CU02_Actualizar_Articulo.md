@@ -11,7 +11,7 @@
 | Actor | usuario |
 | Requerimiento base | RQ02 |
 | Precondiciones | adicionar articulo con el nombre y serial |
-| Postcondiciones | mostrar mensaje "articulo actualizado" |
+| Postcondiciones | N/A |
 | Dependencias | CU01 |
 | Mockup | |
 
@@ -23,6 +23,8 @@
 | 2. Oprimir el botón "Actualizar" | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
 || 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
+|| 6. Generar alerta con el mensaje "Articulo almacenado" |
+
 # Excepciones
 
 ## Excepción 1
