@@ -10,7 +10,7 @@
 | Datos salida | N/A |
 | Actor | usuario |
 | Requerimiento base | RQ04 |
-| Precondiciones | N/A |
+| Precondiciones | El articulo debe estar registrado en el inventario |
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
 | Mockup | |
