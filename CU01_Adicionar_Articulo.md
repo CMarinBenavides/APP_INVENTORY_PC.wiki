@@ -38,3 +38,4 @@
 | --- | --- |
 |4. Los datos contienen caracteres especiales | 4.1 No almaceno los datos |
 || 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales)" |
+|| 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
