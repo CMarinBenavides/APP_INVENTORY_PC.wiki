@@ -18,11 +18,16 @@
 
 | Actor | Sistema |
 | --- | --- |
-| 1. Ingresar datos de entrada ||
-| 2. Oprimir el botón "Actualizar"  | 3. Validar que el campo modificado no este vacío |
-|| 4. Validar que el stock y serial sean un numero entero no negativo, que el valor por unidad sea un numero flotante no negativo y que el nombre no contenga caracteres especiales |
-|| 5. Modificar el articulo con los campos modificados, y la fecha y hora de la ultima modificación |
-|| 6. Almacenar articulo | 
+| 1. Ingresar datos de entrada (nombre o serial) ||
+| 2.Oprimir botón "Buscar" | 3. Validar que el campo de nombre o serial no este vacío |
+|| 4. Validar que el nombre no contenga caracteres especiales y que el serial sea un entero no negativo |
+|| 5. consultar articulo |
+|| 6. Mostrar alerta "Articulo encontrado" |
+| 7. Ingresar datos de entrada (stock, nombre, serial y precio por unidad) ||
+| 8. Oprimir el botón "Actualizar"  | 9. Validar que el campo modificado no este vacío |
+|| 10. Validar que el stock sea un numero entero no negativo y que el valor por unidad sea un numero flotante no negativo |
+|| 11. Modificar el articulo con los campos modificados, y la fecha y hora de la ultima modificación |
+|| 12. Almacenar articulo | 
 
 # Excepciones
 
