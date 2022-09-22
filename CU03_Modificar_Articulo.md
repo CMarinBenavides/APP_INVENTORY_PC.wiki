@@ -11,7 +11,7 @@
 | Datos entrada | nombre, serial, stock o precio por unidad |
 | Datos salida | N/A |
 | Requerimiento base | RQ03 |
-| Precondiciones | N/A |
+| Precondiciones | El articulo debe estar registrado en el inventario |
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
 | Mockup | |
