@@ -21,7 +21,7 @@
 | --- | --- |
 |1. Registrar datos de entrada ||
 |2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
-|| 4. Validar que el serial y nombre no contenga caracteres especiales |
+|| 4. Validar que el serial sea un numero entero no negativo y el nombre no contenga caracteres especiales |
 || 5. Almacenar articulo con el nombre y la serial |
 || 6. Generar alerta con el mensaje "¡Ingresado exitosamente!" |
 
@@ -36,6 +36,6 @@
 ## Excepción 2
 | Paso | Solución |
 | --- | --- |
-|4. Los datos contienen caracteres especiales | 4.1 No almaceno los datos |
+|4. El nombre contiene caracteres especiales o el serial no es un numero positivo | 4.1 No almaceno los datos |
 || 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales)" |
 || 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
