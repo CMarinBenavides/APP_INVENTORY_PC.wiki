@@ -32,7 +32,7 @@
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
-|| 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
+|| 3.2 Mostrar mensaje en pantalla "No hay datos ingresados, ingrese datos nuevamente" |
 
 | Paso | Solución |
 | --- | --- |
