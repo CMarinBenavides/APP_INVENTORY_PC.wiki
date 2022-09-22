@@ -20,7 +20,7 @@
 | Actor | Sistema |
 | --- | --- |
 | 1. Registrar datos de entrada ||
-| 2. Oprimir el botón "Actualizar" | 3. Validar que los campos de los datos no estén vacíos |
+| 2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
 || 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
 || 6. Generar alerta con el mensaje "Articulo almacenado" |
