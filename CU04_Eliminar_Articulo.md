@@ -12,6 +12,7 @@
 | Requerimiento base | RQ04 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
+| Dependencias | CU05 |
 | Mockup | |
 
 # Flujo
