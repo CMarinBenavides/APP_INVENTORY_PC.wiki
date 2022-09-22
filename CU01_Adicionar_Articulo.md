@@ -25,8 +25,15 @@
 || 6. Generar alerta con el mensaje "Articulo almacenado" |
 
 # Excepciones
-## Excepción 1-
+
+## Excepción 1
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
 || 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
+
+## Excepción 2
+| Paso | Solución |
+| --- | --- |
+|4. Los datos contienen caracteres especiales | 4.1 No almaceno los datos |
+|| 4.2 Mostrar mensaje en pantalla "Información no valida contiene (caracteres especiales)" |
