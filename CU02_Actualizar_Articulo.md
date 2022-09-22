@@ -19,10 +19,21 @@
 
 | Actor | Sistema |
 | --- | --- |
-|||
-
+| 1. Registrar datos de entrada ||
+| 2. Oprimir el botón "Actualizar" | 3. Validar que los campos de los datos no estén vacíos |
+|| 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
+|| 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
 # Excepciones
 
+## Excepción 1
 | Paso | Solución |
 | --- | --- |
-|||
+|3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
+|| 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
+
+## Excepción 2
+| Paso | Solución |
+| --- | --- |
+|3. El stock no es un numero entero positivo o el precio por unidad no es un numero flotante positivo | 3.1 No almaceno los datos |
+|| 3.2 Mostrar mensaje en pantalla "stock no valido" o "precio por unidad no valido" |
+|| 3.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
