@@ -12,6 +12,7 @@
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
 | Postcondiciones | Actualizar el articulo ingresado con la cantidad del articulo (stock) y su precio por unidad |
+| Dependencias | N/A |
 | Mockup | |
 
 # Flujo
