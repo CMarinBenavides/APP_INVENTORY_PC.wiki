@@ -6,22 +6,26 @@
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Eliminar Articulo |
 | Descripción | Eliminar articulo del inventario |
-| Datos entrada | nombre o serial del tipo de producto |
-| Datos salida | |
+| Datos entrada | N/A |
+| Datos salida | N/A |
 | Actor | usuario |
-| Requerimiento base | |
-| Precondiciones ||
-| Postcondiciones | |
+| Requerimiento base | RQ04 |
+| Precondiciones | N/A |
+| Postcondiciones | N/A |
 | Mockup | |
 
 # Flujo
 
 | Actor | Sistema |
 | --- | --- |
-|||
+| 1. Seleccionar articulo ||
+| 2.Oprimir botón "Eliminar" | 3.Eliminar articulo |
 
 # Excepciones
 
+##Excepción 1
 | Paso | Solución |
 | --- | --- |
-|||
+| 1. articulo no seleccionado | 1.1 No eliminar articulo |
+|| 1.2 Mostrar mensaje "articulo no seleccionado" |
+|| 1.3 Mostrar mensaje "Error articulo no seleccionado" |
