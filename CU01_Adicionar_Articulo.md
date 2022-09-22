@@ -6,7 +6,7 @@
 | Autor | Cristian Felipe Marin Benavides |
 | Nombre | Adicionar Articulo |
 | Descripción | Adicionar un articulo con su nombre y su serial por tipo de articulo. |
-| Datos entrada | Nombre y serial por tipo de articulo |
+| Datos entrada | Nombre o serial por tipo de articulo |
 | Datos salida | N/A |
 | Actor | usuario |
 | Requerimiento base | RQ01 |
