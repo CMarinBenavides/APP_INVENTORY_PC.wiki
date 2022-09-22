@@ -23,7 +23,6 @@
 |2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el serial y nombre no contenga caracteres especiales |
 || 5. Almacenar articulo con el nombre y la serial |
-|| 6. Generar alerta con el mensaje "Articulo almacenado" |
 
 # Excepciones
 
