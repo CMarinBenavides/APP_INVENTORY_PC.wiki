@@ -34,6 +34,6 @@
 ## Excepción 2
 | Paso | Solución |
 | --- | --- |
-|3. El stock no es un numero entero positivo o el precio por unidad no es un numero flotante positivo | 3.1 No almaceno los datos |
-|| 3.2 Mostrar mensaje en pantalla "stock no valido" o "precio por unidad no valido" |
-|| 3.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
+| 4. El stock no es un numero entero positivo o el precio por unidad no es un numero flotante positivo | 4.1 No almaceno los datos |
+|| 4.2 Mostrar mensaje en pantalla "stock no valido" o "precio por unidad no valido" |
+|| 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
