@@ -23,7 +23,7 @@
 
 # Excepciones
 
-##Excepción 1
+## Excepción 1
 | Paso | Solución |
 | --- | --- |
 | 1. articulo no seleccionado | 1.1 No eliminar articulo |
