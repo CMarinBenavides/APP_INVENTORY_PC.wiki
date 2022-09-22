@@ -30,4 +30,5 @@
 ## Excepción 1
 | Paso | Solución |
 | --- | --- |
-|||
+|3. los campos están vacíos | 3.1 No almaceno los datos del campo vacío |
+|| 3.2 Mostrar mensaje en pantalla "Ingrese al menos una serial o nombre" |
