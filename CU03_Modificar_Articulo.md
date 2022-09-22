@@ -5,17 +5,17 @@
 | Campo | Información |
 | --- | --- |
 | Código | CU03 |
-| Autor | Cristian Felipe Marin Benavides |
 | Nombre | Modificar Articulo |
+| Actor | usuario |
 | Descripción | Modificar el nombre, stock y precio por unidad del artículo el cual se busca por medio del nombre o serial del tipo de articulo. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. |
 | Datos entrada | nombre, serial, stock o precio por unidad |
 | Datos salida | N/A |
-| Actor | usuario |
 | Requerimiento base | RQ03 |
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
 | Mockup | |
+| Autor | Cristian Felipe Marin Benavides |
 
 ## Flujo
 
