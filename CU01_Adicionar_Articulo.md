@@ -21,7 +21,7 @@
 
 | Actor | Sistema |
 | --- | --- |
-|1. Registrar datos de entrada ||
+|1. Digitar datos de entrada ||
 |2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el serial sea un numero entero no negativo y el nombre no contenga caracteres especiales |
 || 5. Almacenar articulo con el nombre y la serial |
