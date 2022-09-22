@@ -8,7 +8,7 @@
 | Nombre | Adicionar Articulo |
 | Actor | usuario |
 | Descripción | Adicionar un articulo con su nombre y su serial por tipo de articulo. |
-| Datos entrada | Nombre y/o serial por tipo de articulo |
+| Datos entrada | Nombre y serial por tipo de articulo |
 | Datos salida | N/A |
 | Requerimiento base | RQ01 |
 | Precondiciones | N/A |
