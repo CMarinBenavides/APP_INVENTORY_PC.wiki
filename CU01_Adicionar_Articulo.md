@@ -1,4 +1,6 @@
-# Identificación
+# Adicionar Articulo
+
+## Identificación
 
 | Campo | Información |
 | --- | --- |
@@ -15,7 +17,7 @@
 | Dependencias | N/A |
 | Mockup | |
 
-# Flujo
+## Flujo
 
 | Actor | Sistema |
 | --- | --- |
@@ -25,15 +27,15 @@
 || 5. Almacenar articulo con el nombre y la serial |
 || 6. Generar alerta con el mensaje "¡Ingresado exitosamente!" |
 
-# Excepciones
+## Excepciones
 
-## Excepción 1
+### Excepción 1
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
 || 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
 
-## Excepción 2
+### Excepción 2
 | Paso | Solución |
 | --- | --- |
 |4. El nombre contiene caracteres especiales o el serial no es un numero positivo | 4.1 No almaceno los datos |
