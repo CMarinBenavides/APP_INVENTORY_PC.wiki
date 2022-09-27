@@ -22,7 +22,7 @@
 | Actor | Sistema |
 | --- | --- |
 | 1. Ingresar datos de entrada ||
-| 2. Oprimir el botón "Actualizar"  | 3. Validar que el campo modificado no este vacío |
+| 2. Oprimir el botón con el icono de un lápiz | 3. Validar que el campo modificado no este vacío |
 || 4. Validar que el stock sea un numero entero no negativo y que el valor por unidad sea un numero flotante no negativo |
 || 5. Modificar el articulo con los campos modificados, y la fecha y hora de la ultima modificación |
 || 6. Almacenar articulo | 
