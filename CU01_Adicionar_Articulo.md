@@ -14,7 +14,7 @@
 | Precondiciones | N/A |
 | Postcondiciones | N/A |
 | Dependencias | N/A |
-| Mockup | ![CU01](https://user-images.githubusercontent.com/47839414/192544966-1a49354e-d67a-4ada-a36e-90eca9ae2648.png) |
+| Mockup | ![CU01](https://user-images.githubusercontent.com/47839414/192547379-f2a09471-7f7a-4c99-afcf-afc0478ce2d3.png) |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
