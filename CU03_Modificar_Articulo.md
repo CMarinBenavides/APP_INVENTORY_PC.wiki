@@ -15,7 +15,7 @@
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
 | Mockup | ![CU03](https://user-images.githubusercontent.com/47839414/192561567-3ee26a6c-66f9-43de-a059-969f9cbf33a5.png) |
-| Autor | Cristian Felipe Marin Benavides |
+| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
