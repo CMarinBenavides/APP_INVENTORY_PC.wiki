@@ -6,3 +6,5 @@
 | [CU04](CU04_Eliminar_Articulo) | Eliminar Articulo | [x] Alta [ ] Media [ ] Baja |
 | [CU05](CU05_Buscar_Articulo) | Buscar Articulo | [x] Alta [ ] Media [ ] Baja |
 | [CU06](CU06_Consultar_Informe_Inventario_Actual) | Consultar Informe Existencias Actuales | [x] Alta [ ] Media [ ] Baja |
+| [CU07](CU07_Consultar_Informe_Inventario_Filtrado) | Consultar Informe Artículos Filtrados | [x] Alta [ ] Media [ ] Baja |
+| [CU08](CU08_Consultar_Reporte_Manejo_Inventario) | Consultar Reporte del Manejo del Inventario | [x] Alta [ ] Media [ ] Baja |
