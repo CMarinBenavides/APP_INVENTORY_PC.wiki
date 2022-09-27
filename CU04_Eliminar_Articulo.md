@@ -7,28 +7,26 @@
 | Código | CU04 |
 | Nombre | Eliminar Articulo |
 | Actor | usuario |
-| Descripción | Eliminar articulo del inventario |
+| Descripción | El usuario elimina el articulo por completo de la BD mediante oprimir el botón con un icono de una caneca de basura que se encuentra al lado de la información del articulo en la columna de opciones. |
 | Datos entrada | N/A |
 | Datos salida | N/A |
 | Requerimiento base | RQ04 |
-| Precondiciones | El articulo debe estar registrado en el inventario |
+| Precondiciones | El articulo debe estar registrado en el inventario y el usuario debió buscar previamente el articulo |
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
 | Mockup | |
-| Autor | Cristian Felipe Marin Benavides |
+| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
 | Actor | Sistema |
 | --- | --- |
-| 1. Seleccionar articulo ||
-| 2.Oprimir botón "Eliminar" | 3.Eliminar articulo |
+| 1.Oprimir botón con el icono de una caneca de basura | 2. Eliminar articulo |
 
-# Excepciones
+## Flujo Alterno
 
-### Excepción 1
-| Paso | Solución |
+## Excepciones
+
+| Excepción | Solución |
 | --- | --- |
-| 1. articulo no seleccionado | 1.1 No eliminar articulo |
-|| 1.2 Mostrar mensaje "articulo no seleccionado" |
-|| 1.3 Mostrar mensaje "Error articulo no seleccionado" |
+| El modulo de persistencia no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
