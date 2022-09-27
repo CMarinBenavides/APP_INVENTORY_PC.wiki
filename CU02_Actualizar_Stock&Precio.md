@@ -27,17 +27,18 @@
 || 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
 || 6. Generar alerta con el mensaje "Articulo almacenado" |
 
-## Excepciones
+## Flujo Alterno
 
-### Excepción 1
 | Paso | Solución |
 | --- | --- |
 |3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
 || 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
 
-### Excepción 2
 | Paso | Solución |
 | --- | --- |
 | 4. El stock no es un numero entero positivo o el precio por unidad no es un numero flotante positivo | 4.1 No almaceno los datos |
 || 4.2 Mostrar mensaje en pantalla "stock no valido" o "precio por unidad no valido" |
 || 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
+
+## Excepciones
+
