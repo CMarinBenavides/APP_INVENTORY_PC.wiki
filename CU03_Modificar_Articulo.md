@@ -7,7 +7,7 @@
 | Código | CU03 |
 | Nombre | Modificar Articulo |
 | Actor | usuario |
-| Descripción | Modificar el nombre, stock y precio por unidad del artículo el cual se busca por medio del nombre el cual no puede contener caracteres especiales o la serial del articulo la cual solo puede contener 2 letras y 3 caracteres numéricos. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. |
+| Descripción | Modificar el nombre, serial, stock y precio por unidad del artículo el cual se busca por medio del nombre el cual no puede contener caracteres especiales o la serial del articulo la cual solo puede contener 2 letras y 3 caracteres numéricos. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. |
 | Datos entrada | nombre, serial, stock y precio por unidad |
 | Datos salida | N/A |
 | Requerimiento base | RQ03 |
