@@ -7,7 +7,7 @@
 | Código | CU01 |
 | Nombre | Adicionar Articulo |
 | Actor | usuario |
-| Descripción | Adicionar un articulo con su nombre y con su serial que representa el tipo de articulo que es con una longitud de 5 caracteres numéricos  |
+| Descripción | Adicionar un articulo con su nombre el cual no puede contener caracteres especiales (ej. @) y con su serial que representa el tipo de articulo que es con una longitud de 3 caracteres numéricos y 2 caracteres alfabéticos. |
 | Datos entrada | Nombre y serial |
 | Datos salida | N/A |
 | Requerimiento base | RQ01 |
