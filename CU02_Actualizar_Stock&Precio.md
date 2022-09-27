@@ -5,17 +5,17 @@
 | Campo | Información |
 | --- | --- |
 | Código | CU02 |
-| Autor | Cristian Felipe Marin Benavides |
 | Nombre | Actualizar Articulo |
-| Descripción | Actualizar articulo con la cantidad del articulo (stock) y el valor por unidad del articulo. |
+| Actor | usuario |
+| Descripción | Actualizar el articulo ya previamente adicionado, con la cantidad del articulo (stock) que es un numero entero positivo y el valor por unidad del articulo es cual también maneja números enteros positivos. |
 | Datos entrada | Cantidad del articulo (stock) y valor por unidad del articulo |
 | Datos salida | N/A |
-| Actor | usuario |
 | Requerimiento base | RQ02 |
 | Precondiciones | Adicionar articulo con el nombre y serial |
 | Postcondiciones | N/A |
 | Dependencias | CU01 |
-| Mockup | |
+| Mockup | ![CU02](https://user-images.githubusercontent.com/47839414/192549141-2581e9d0-5f2c-4822-93eb-03feac156d69.png) |
+| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
@@ -25,7 +25,7 @@
 | 2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
 || 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
-|| 6. Generar alerta con el mensaje "Articulo almacenado" |
+|| 6. Generar alerta con el mensaje "Articulo almacenado." |
 
 ## Flujo Alterno
 
@@ -42,3 +42,6 @@
 
 ## Excepciones
 
+| Excepción | Solución |
+| --- | --- |
+| El modulo de persistencia no se encuentra habilitado | Guardar log del error y reiniciar aplicación |
