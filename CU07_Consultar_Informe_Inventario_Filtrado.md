@@ -4,41 +4,32 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU07 |
-| Nombre | Consultar Informe Artículos Filtrados |
+| Código | CU06 |
+| Nombre | Consultar Informe Existencias Actuales |
 | Actor | usuario |
-| Descripción | Actualizar el articulo ya previamente adicionado, con la cantidad del articulo (stock) que es un numero entero positivo y el valor por unidad del articulo es cual también maneja números enteros positivos. |
-| Datos entrada | Cantidad del articulo (stock) y valor por unidad del articulo |
+| Descripción | El usuario consulta las existencias actuales de artículos, es decir, de todo el inventario que se encuentra en ese momento, por medio de oprimir un botón con un icono de impresora el usuario puede imprimir la lista de todos los artículos con el nombre, stock, precio por unidad y precio bruto. |
+| Datos entrada | N/A |
 | Datos salida | N/A |
-| Requerimiento base | RQ02 |
-| Precondiciones | Adicionar articulo con el nombre y serial |
+| Requerimiento base | RQ06 |
+| Precondiciones | N/A |
 | Postcondiciones | N/A |
-| Dependencias | CU01 |
-| Mockup | ![CU02](https://user-images.githubusercontent.com/47839414/192549141-2581e9d0-5f2c-4822-93eb-03feac156d69.png) |
+| Dependencias | N/A |
+| Mockup | |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
 | Actor | Sistema |
 | --- | --- |
-| 1. Registrar datos de entrada ||
-| 2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
-|| 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
-|| 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
-|| 6. Generar alerta con el mensaje "Articulo almacenado." |
+| 1. Oprimir el botón con un icono de impresora | 2. Validar que hayan artículos en la BD |
+|| 3. Guardar lista de artículos con el nombre, stock, precio por unidad y precio bruto en PDF |
+|| 4. Abrir interfaz para imprimir |
 
 ## Flujo Alterno
 
 | Paso | Solución |
 | --- | --- |
-|3. Los campos de los datos están vacíos | 3.1 No almaceno los datos |
-|| 3.2 Mostrar mensaje en pantalla "Ingrese datos" |
-
-| Paso | Solución |
-| --- | --- |
-| 4. El stock no es un numero entero positivo o el precio por unidad no es un numero flotante positivo | 4.1 No almaceno los datos |
-|| 4.2 Mostrar mensaje en pantalla "stock no valido" o "precio por unidad no valido" |
-|| 4.3 Mostrar mensaje en pantalla "Error, Ingrese nuevamente los datos" |
+| 2. No hay artículos en la BD | 2.1 Mostrar mensaje "No hay artículos para imprimir" |
 
 ## Excepciones
 
