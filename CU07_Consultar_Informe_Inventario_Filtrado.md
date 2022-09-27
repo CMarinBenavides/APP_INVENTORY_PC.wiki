@@ -22,7 +22,7 @@
 | Actor | Sistema |
 | --- | --- |
 | 1. Oprimir el botón "Consultar" | 2. Validar que hayan artículos en el inventario |
-|| 3. Mostrar lista de los artículos filtrados con su nombre, stock, precio por unidad y precio bruto |
+|| 3. Mostrar lista de los artículos filtrados con su nombre, stock, precio por unidad, precio bruto y la ultima modificación |
 
 | Actor | Sistema |
 | --- | --- |
