@@ -7,14 +7,14 @@
 | Código | CU05 |
 | Nombre | Buscar Articulo |
 | Actor | usuario |
-| Descripción | El usuario busca el articulo por medio del nombre o el serial que representa el tipo de articulo. |
+| Descripción | El usuario busca el articulo por medio del nombre el cual no puede contener caracteres especiales o el serial que representa el tipo de articulo y que esta compuesto por 2 letras y 3 caracteres numéricos, después se oprime el botón "Buscar". |
 | Datos entrada | nombre y serial |
 | Datos salida | N/A |
 | Requerimiento base | N/A |
 | Precondiciones | N/A |
 | Postcondiciones | Mostrar en una lista el resultado o posibles resultados |
 | Dependencias | N/A |
-| Mockup | |
+| Mockup | ![CU05](https://user-images.githubusercontent.com/47839414/192648658-a45682e8-c634-43ba-915e-06bda92ce9fe.png) |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
