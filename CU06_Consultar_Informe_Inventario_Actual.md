@@ -1,28 +1,27 @@
-# Actualizar Articulo
+# Consultar Informe Existencias Actuales
 
 ## Identificación
 
 | Campo | Información |
 | --- | --- |
-| Código | CU02 |
-| Autor | Cristian Felipe Marin Benavides |
-| Nombre | Actualizar Articulo |
-| Descripción | Actualizar articulo con la cantidad del articulo (stock) y el valor por unidad del articulo. |
-| Datos entrada | Cantidad del articulo (stock) y valor por unidad del articulo |
-| Datos salida | N/A |
+| Código | CU06 |
+| Nombre | Consultar Informe Existencias Actuales |
 | Actor | usuario |
+| Descripción | El usuario consulta un informe de las existencias actuales de artículos, es decir, de todo el inventario que se encuentra en ese momento, por medio de oprimir un botón de impresora el usuario puede imprimir la lista de todos los artículos con el nombre, stock, precio por unidad, precio bruto. |
+| Datos entrada | N/A |
+| Datos salida | N/A |
 | Requerimiento base | RQ02 |
-| Precondiciones | Adicionar articulo con el nombre y serial |
+| Precondiciones | N/A |
 | Postcondiciones | N/A |
-| Dependencias | CU01 |
+| Dependencias | N/A |
 | Mockup | |
+| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
 | Actor | Sistema |
 | --- | --- |
-| 1. Registrar datos de entrada ||
-| 2. Oprimir el botón "Adicionar" | 3. Validar que los campos de los datos no estén vacíos |
+| 1. Oprimir el botón con un icono de impresora | 3. Validar que los campos de los datos no estén vacíos |
 || 4. Validar que el stock sea un numero entero no negativo, y que el precio por unidad sea un numero flotante no negativo |
 || 5. Actualizar el articulo con el stock, el precio por unidad y la fecha y hora de la adición |
 || 6. Generar alerta con el mensaje "Articulo almacenado" |
