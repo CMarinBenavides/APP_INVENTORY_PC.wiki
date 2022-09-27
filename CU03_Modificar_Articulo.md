@@ -7,7 +7,7 @@
 | Código | CU03 |
 | Nombre | Modificar Articulo |
 | Actor | usuario |
-| Descripción | Modificar el nombre, serial, stock y precio por unidad del artículo el cual se busca por medio del nombre el cual no puede contener caracteres especiales o la serial del articulo la cual solo puede contener 2 letras y 3 caracteres numéricos. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. |
+| Descripción | Modificar el nombre, serial, stock y precio por unidad del artículo el cual se busca por medio del nombre el cual no puede contener caracteres especiales o la serial del articulo la cual solo puede contener 2 letras y 3 caracteres numéricos. Al momento de modificar el articulo queda registrada la fecha y hora de la ultima modificación. El articulo que va a ser modificado aparece en una lista con los campos editables y el campo que no se edite permanece tal cual como se ve. |
 | Datos entrada | nombre, serial, stock y precio por unidad |
 | Datos salida | N/A |
 | Requerimiento base | RQ03 |
@@ -23,9 +23,11 @@
 | --- | --- |
 | 1. Ingresar datos de entrada ||
 | 2. Oprimir el botón con el icono de un lápiz | 3. Validar que el campo modificado no este vacío |
-|| 4. Validar que el stock sea un numero entero no negativo y que el valor por unidad sea un numero flotante no negativo |
+|| 4. Validar que el nombre no contenga caracteres, que la serial contenga 5 caracteres de los cuales los dos primeros son letras y los demás números enteros positivos, que el stock sea un numero entero no negativo y que el valor por unidad sea un numero flotante no negativo |
 || 5. Modificar el articulo con los campos modificados, y la fecha y hora de la ultima modificación |
 || 6. Almacenar articulo | 
+|| 7. Mostrar una alerta con el mensaje "Articulo modificado exitosamente." |
+|| 8. Recargar lista donde se muestra el articulo |
 
 ## Flujo Alterno
 
