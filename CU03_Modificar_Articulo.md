@@ -14,7 +14,7 @@
 | Precondiciones | El articulo debe estar registrado en el inventario |
 | Postcondiciones | N/A |
 | Dependencias | CU05 |
-| Mockup | ![CU03](https://user-images.githubusercontent.com/47839414/192561567-3ee26a6c-66f9-43de-a059-969f9cbf33a5.png) |
+| Mockup | ![CU03](https://user-images.githubusercontent.com/47839414/192642091-99c872fc-7580-4e57-a6f0-4abb0eb76d7e.png) |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
