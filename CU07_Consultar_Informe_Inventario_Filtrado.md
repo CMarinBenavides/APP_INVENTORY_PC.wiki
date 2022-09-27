@@ -36,7 +36,7 @@
 
 | Paso | Solución |
 | --- | --- |
-| 2. No hay artículos en la BD | 2.1 Mostrar mensaje "No hay artículos en el inventario" |
+| 2. No hay artículos en el inventario | 2.1 Mostrar mensaje "No hay artículos en el inventario" |
 
 ## Excepciones
 
