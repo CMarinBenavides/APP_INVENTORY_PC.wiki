@@ -14,7 +14,7 @@
 | Precondiciones | Adicionar articulo con el nombre y serial |
 | Postcondiciones | N/A |
 | Dependencias | CU01 |
-| Mockup | ![CU02](https://user-images.githubusercontent.com/47839414/192549141-2581e9d0-5f2c-4822-93eb-03feac156d69.png) |
+| Mockup | ![CU02](https://user-images.githubusercontent.com/47839414/192638628-c1fd6535-1db1-4eee-b14a-34b4db3dbafd.png) |
 | Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
