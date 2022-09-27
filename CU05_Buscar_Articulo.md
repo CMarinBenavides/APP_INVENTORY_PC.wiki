@@ -7,15 +7,15 @@
 | Código | CU05 |
 | Nombre | Buscar Articulo |
 | Actor | usuario |
-| Descripción | Buscar articulo por medio del nombre o el serial del tipo de producto |
-| Datos entrada | nombre y/o serial |
+| Descripción | El usuario busca el articulo por medio del nombre o el serial que representa el tipo de articulo. |
+| Datos entrada | nombre y serial |
 | Datos salida | N/A |
 | Requerimiento base | N/A |
 | Precondiciones | N/A |
 | Postcondiciones | Mostrar en una lista el resultado o posibles resultados |
 | Dependencias | N/A |
 | Mockup | |
-| Autor | Cristian Felipe Marin Benavides |
+| Autor | Cristian Felipe Marin Benavides - 27/09/2022 |
 
 ## Flujo
 
