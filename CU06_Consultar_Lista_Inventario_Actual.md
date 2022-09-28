@@ -1,11 +1,11 @@
-# Consultar Informe Existencias Actuales
+# Consultar Lista Existencias Actuales
 
 ## Identificación
 
 | Campo | Información |
 | --- | --- |
 | Código | CU06 |
-| Nombre | Consultar Informe Existencias Actuales |
+| Nombre | Consultar Lista Existencias Actuales |
 | Actor | usuario |
 | Descripción | El usuario consulta las existencias actuales de artículos, es decir, de todo el inventario que se encuentra en ese momento, por medio de oprimir el botón "Consultar" el usuario consigue la lista de todos los artículos con el nombre, stock, precio por unidad, precio bruto y la ultima modificación, la cual puede imprimir por medio de un botón con icono de impresora que aparecerá después de oprimir el botón "Consultar". |
 | Datos entrada | N/A |
