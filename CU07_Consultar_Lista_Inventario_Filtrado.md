@@ -1,11 +1,11 @@
-# Consultar Informe Artículos Filtrados
+# Consultar Lista Artículos Filtrados
 
 ## Identificación
 
 | Campo | Información |
 | --- | --- |
 | Código | CU07 |
-| Nombre | Consultar Informe Artículos Filtrados |
+| Nombre | Consultar Lista Artículos Filtrados |
 | Actor | usuario |
 | Descripción | El usuario consulta el articulo por medio de oprimir el botón "Consultar" el usuario consigue la lista filtrada del artículo o artículos similares con el nombre, stock, precio por unidad, precio bruto y la ultima modificación, la cual puede imprimir por medio de un botón con icono de impresora que aparecerá después de oprimir el botón "Consultar" al lado del artículo en la columna de opciones para imprimir la información solo de dicho artículo y al lado del botón "Consultar" para imprimir todos los artículos filtrados. |
 | Datos entrada | N/A |
