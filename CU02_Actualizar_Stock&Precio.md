@@ -5,7 +5,7 @@
 | Campo | Información |
 | --- | --- |
 | Código | CU02 |
-| Nombre | Actualizar Articulo |
+| Nombre | Actualizar Stock y Precio por unidad |
 | Actor | usuario |
 | Descripción | Actualizar el articulo ya previamente adicionado, con la cantidad del articulo (stock) que es un numero entero positivo y el valor por unidad del articulo es cual también maneja números enteros positivos. |
 | Datos entrada | Cantidad del articulo (stock) y valor por unidad del articulo |
