@@ -10,7 +10,7 @@
 | Descripción | El usuario busca el articulo por medio del nombre el cual no puede contener caracteres especiales o el serial que representa el tipo de articulo y que esta compuesto por 2 letras y 3 caracteres numéricos, después se oprime el botón "Buscar". |
 | Datos entrada | nombre y serial |
 | Datos salida | N/A |
-| Requerimiento base | N/A |
+| Requerimiento base | RQ02, RQ03, RQ04, RQ05 y RQ06 |
 | Precondiciones | N/A |
 | Postcondiciones | Mostrar en una lista el resultado o posibles resultados |
 | Dependencias | N/A |
