@@ -6,6 +6,7 @@
 * [Requerimientos](Requerimientos)
 * [Acta de Requerimientos](Acta_de_Requerimientos)
 * [Listado de casos de uso](Lista_Casos_de_Uso)
+* [Diagramas de caso de uso](Diagramas_Casos_de_Uso)
 #### Diseño
 * [Diagrama actividades](Diagrama_actividades)
 * [Diagrama de clases](Diagrama_clases)
