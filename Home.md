@@ -3,6 +3,8 @@ Aplicación la cual permite adicionar, eliminar y controlar el ingreso y salida 
 | Desarrollador | Cliente |
 | --- | --- |
 | Cristian Felipe Marin Benavides | Andrés Camilo Machuca Rodriguez |
+|cmarinb@ucentral.edu.co||
+|+57 3192543982||
 
 | Requerimientos | Versión |
 | --- | --- |
