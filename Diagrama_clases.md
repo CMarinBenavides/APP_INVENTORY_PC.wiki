@@ -1,4 +1,4 @@
-| Código | Diagrama de clase |
-| --- | --- |
-| DC01 | ![DC01](https://user-images.githubusercontent.com/47839414/194207714-3f3f55fb-62eb-4455-a881-f2fd39bd99ed.png) | 
+#Diagrama de clases
+
+![Diagrama de Clase](https://user-images.githubusercontent.com/47839414/200056409-79c87280-e27e-4d6f-a783-9060f2dea736.jpeg)
 
