@@ -8,7 +8,7 @@
 * [Listado de casos de uso](Lista_Casos_de_Uso)
 * [Diagramas de casos de uso](Diagramas_Casos_de_Uso)
 #### Diseño
-* [Diagrama de concepto](Diagrama_concepto)
+* [Diagrama de dominio](Diagrama_dominio)
 * [Diagrama de clases](Diagrama_clases)
 * [Diagrama de secuencias](Diagrama_secuencias)
 * [Modelo Entidad-Relación](Diagrama_Entidad_Relación)
