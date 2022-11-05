@@ -11,7 +11,6 @@
 * [Diagrama de dominio](Diagrama_dominio)
 * [Diagrama de clases](Diagrama_clases)
 * [Modelo Entidad-Relación](Diagrama_Entidad_Relación)
-* [Diseño Base de datos](Base_Datos)
 #### Construcción
 * [Pruebas](pruebas_app)
 * [Implementación](implementacion_app)
