@@ -1,3 +1,3 @@
-| código | Modelo Entidad-Relacion |
-| --- | --- |
-| MER01 | ![MER01](https://user-images.githubusercontent.com/47839414/196560460-f9f33dae-150f-4760-a10d-8bc5905691de.png) |
+Modelo Entidad-Relacion
+![Modelo entidad-relacion](https://user-images.githubusercontent.com/47839414/200092015-3f0f7009-1f86-426f-80e6-2d73cff47fd4.png)
+Si desea ver la imagen a pantalla completa presione [Aqui](https://user-images.githubusercontent.com/47839414/200092015-3f0f7009-1f86-426f-80e6-2d73cff47fd4.png).
