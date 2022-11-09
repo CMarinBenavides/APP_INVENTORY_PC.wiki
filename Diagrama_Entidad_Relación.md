@@ -1,5 +1,4 @@
 Modelo Entidad-Relacion
-![Modelo entidad-relacion](https://user-images.githubusercontent.com/47839414/200097330-adb1d0d9-381b-4d4d-bb2c-fa39b4754e04.png)
+![Modelo entidad-relacion](https://user-images.githubusercontent.com/47839414/200709974-9beb4fd3-497d-4c16-998c-a7703bf7cd6c.png)
 
-
-Si desea ver la imagen a pantalla completa presione [Aqui](https://user-images.githubusercontent.com/47839414/200097330-adb1d0d9-381b-4d4d-bb2c-fa39b4754e04.png).
+Si desea ver la imagen a pantalla completa presione [Modelo entidad-relacion](https://user-images.githubusercontent.com/47839414/200709974-9beb4fd3-497d-4c16-998c-a7703bf7cd6c.png).
