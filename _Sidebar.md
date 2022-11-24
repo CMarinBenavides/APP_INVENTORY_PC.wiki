@@ -12,9 +12,9 @@
 * [Diagrama de clases](Diagrama_clases)
 * [Modelo Entidad-Relación](Diagrama_Entidad_Relación)
 #### Construcción
-* [Pruebas](pruebas_app)
-* [Implementación](implementacion_app)
+
 #### Pruebas
+* [Pruebas](pruebas_app)
 #### Implementación
 * [Pruebas usuario final](pruebas_usuario)
 * [Entrega final](entrega_final)
